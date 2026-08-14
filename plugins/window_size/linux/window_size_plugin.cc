@@ -146,7 +146,7 @@ static FlMethodResponse* get_window_info(FlWindowSizePlugin* self) {
     GdkRectangle frame;
     gdk_monitor_get_geometry(monitor, &frame);
     if ((x >= frame.x && x <= frame.x + frame.width) &&
-        (y >= frame.y && y <= frame.y + frame.width)) {
+        (y >= frame.y && y <= frame.y + frame.height)) {
       monitor_with_window = monitor;
       break;
     }
